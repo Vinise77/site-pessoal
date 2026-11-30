@@ -1,4 +1,3 @@
-
 const MEU_EMAIL = "seuemail@exemplo.com";
 
 const botaoMenu = document.getElementById("menu-botao");
